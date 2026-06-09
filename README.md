@@ -1,2 +1,2 @@
 # Brow-Sense
-coffee whith Ai
+coffee with Ai
